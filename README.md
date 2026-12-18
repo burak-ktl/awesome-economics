@@ -93,6 +93,9 @@ A curated collection of resources for the modern economist.
 * [UN Comtrade](https://comtradeplus.un.org/) - The standard for bilateral trade flow data.
 * 🌐 [World Bank Open Data](https://data.worldbank.org/) - The primary gateway for global development indicators and micro-level survey data from emerging markets.
 
+### 🌾 Sectoral & Regional Datasets
+* 🇯🇵 [Japan Green Tea Production & Trade Dataset (1926–2026)](https://github.com/carrabre/japanese-tea-production-data) - 100-year open CSV/JSON time series compiled from official MAFF Crop Statistics (e-Stat), Kyoto auction tencha-to-sencha price ratios (1977–2025), and monthly powdered green tea exports (CC BY 4.0 / Japan PDL 1.0, with executable Google Colab notebook).
+
 ---
 
 ## 💻 Software & Programming
